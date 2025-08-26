@@ -6,12 +6,16 @@
     Retorne os elementos do array, separando-os por hífen (n1 - n2).
     */
 
-    //ENTRADA
+    // ENTRADA
+    let num1 = Number(prompt("Digite o primeiro número:"));
+    let num2 = Number(prompt("Digite o segundo número:"));
 
+    let numeros = [num1, num2];
 
-    //PROCESSAMENTO
+    // PROCESSAMENTO 
+    let meuArray = [n1, n2];
+    meuArray.sort((a, b) => a - b);
 
-
-    //SAÍDA
-
+    // SAÍDA
+    document.write(`${meuArray.join(` - `)}`);
 </script>

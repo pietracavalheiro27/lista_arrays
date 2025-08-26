@@ -7,11 +7,16 @@
     */
 
     //ENTRADA
-
+    const n1 = Number(prompt(`Digite o primeiro número:`));
+    const n2 = Number(prompt(`Digite o segundo número:`));
+    const n3 = Number(prompt(`Digite o terceiro número:`));
+    
 
     //PROCESSAMENTO
-
+    let meuArray = [n1, n2, n3];
+    meuArray.sort((a, b) => b - a);
 
     //SAÍDA
+document.write(`${meuArray.join(` - `)}`);
 
 </script>
