@@ -8,12 +8,17 @@
     Apresente a lista antiga de SUVs e a nova lista, após a remoção do veículo solicitado.
     */
 
-    //ENTRADA
+    const remover = prompt(`Qual carro desta lista gostaria de remover? ("Tiggo", "Sportage", "Tucson", "EcoSport")`);
+
+    let carrosSUV = ["Tiggo", "Sportage", "Tucson", "EcoSport"];
+    const index = carrosSUV.indexOf(remover);
+    if (index > -1) {
+        carrosSUV.splice(index, 1);
+    }
+    console.log(carrosSUV);
 
 
-    //PROCESSAMENTO
-
-
-    //SAÍDA
+    document.write(`A lista antiga de SUVs são:"Tiggo", "Sportage", "Tucson", "EcoSport"<br>`);
+    document.write(`A nova lista sera: ${carrosSUV}<br>`);
 
 </script>

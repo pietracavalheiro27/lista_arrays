@@ -8,12 +8,16 @@
     Apresente para o usuário se a LETRA que ele quer procurar existe ou não na palavra digitada e qual a primeira posição da LETRA na PALAVRA.
     */
 
-    //ENTRADA
 
-
-    //PROCESSAMENTO
-
-
-    //SAÍDA
+    const palavra = prompt(`Informe uma palavra`).toUpperCase();
+    const letra = prompt(`Informe uma letra`).toUpperCase();
+   
+   const posicao = palavra.indexOf(letra);
+   
+   if (posicao !== -1) {
+        alert(`A letra ${letra} existe na palavra ${palavra} e sua primeira posição é ${posicao}.`);
+    } else {
+        alert(`A letra ${letra} não existe na palavra ${palavra}.`);
+    }
 
 </script>

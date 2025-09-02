@@ -8,12 +8,12 @@
     Apresente a lista antiga de SUVs e a nova lista, após a adição do veículo solicitado.
     */
 
-    //ENTRADA
+    const adicionar = prompt(`Qual carro deseja adicionar nesta lista? ("Tiggo", "Sportage", "Tucson", "EcoSport")`);
 
+    let carrosSUV = ["Tiggo", "Sportage", "Tucson", "EcoSport"];
+    carrosSUV.push(adicionar);
 
-    //PROCESSAMENTO
-
-
-    //SAÍDA
+    document.write(`A lista antiga é:"Tiggo", "Sportage", "Tucson", "EcoSport"<br>`);
+    document.write(`A nova lista agora é:${carrosSUV}<br>`);
 
 </script>

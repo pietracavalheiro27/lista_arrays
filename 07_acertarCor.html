@@ -12,15 +12,19 @@
     NÃO FOI DESSA VEZ... TENTE NOVAMENTE!
     */
 
-    //ENTRADA
-
-
-    //PROCESSAMENTO
-
-
-    //SAÍDA
-
-
+   
+    let corEscolhida = prompt(`Informe uma cor`).toLocaleLowerCase()
+    const nomeCores = ["azul", "amarelo", "verde", "branco", "preto", "marrom", "cinza"];
+    let numeroAleatorio = Math.floor(Math.random() * 7);
+   
+    const corSorteada = nomeCores[numeroAleatorio];
+     if (corEscolhida === corSorteada) {
+        alert(`PARABÉNS! VOCÊ ESTÁ COM SORTE NA COR ${corSorteada}!`);
+    } else {
+        alert(`NÃO FOI DESSA VEZ... TENTE NOVAMENTE! A cor era ${corSorteada}.`);
+    }
+   
+    
     /*
     Para gerar números aleatórios, há a função random, da biblioteca Math. Nesse caso, o comando deverá ser o Math.random().
     Contudo, o Math.random() irá gerar um número aleatório no intervalo entre 0 e 1, por exemplo, 0.678234283472.
